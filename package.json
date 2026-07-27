@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "mysql2": "^3.15.1",
+    "node-fetch": "^3.3.2",
+    "prompt-sync": "^4.2.0",
+    "react-native-geolocation-service": "^5.3.1",
+    "react-native-permissions": "^5.4.4"
+  }
+}
